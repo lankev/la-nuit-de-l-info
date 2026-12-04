@@ -4,7 +4,7 @@
 
 Incarnez Pingu et visitez un musée consacré aux réussites de l’humanité. Le quartier, ses habitants et les trois galeries se parcourent en vue subjective, en solo ou jusqu’à quatre joueurs. Les archives documentées sont accompagnées de sources. Les projections de 2046 sont signalées comme fictives.
 
-**[Jouer dans le navigateur](https://script.google.com/macros/s/AKfycbz70vBaE7SwVyWatRGlYpeO7EeMEmAkTIAPIHudiZAzTNqIpuyIfuelJewuvzrL-HjT/exec)** · **Classeur Google Sheets** · lien à ajouter après vérification du partage
+**[Jouer dans le navigateur](https://script.google.com/macros/s/AKfycbz70vBaE7SwVyWatRGlYpeO7EeMEmAkTIAPIHudiZAzTNqIpuyIfuelJewuvzrL-HjT/exec)** · **[Classeur Google Sheets](https://docs.google.com/spreadsheets/d/1m-PypUmLv8YOpEyOwvD2G0Eea135JTPe47p80A9kQGM/edit?usp=sharing)**
 
 ## Jouer
 
